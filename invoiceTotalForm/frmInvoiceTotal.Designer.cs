@@ -32,7 +32,7 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
-            this.txtSubtotal = new System.Windows.Forms.TextBox();
+            this.invoiceSubtotal = new System.Windows.Forms.TextBox();
             this.txtDiscountPct = new System.Windows.Forms.TextBox();
             this.txtDiscountAmt = new System.Windows.Forms.TextBox();
             this.txtTotal = new System.Windows.Forms.TextBox();
@@ -87,11 +87,11 @@
             // 
             // txtSubtotal
             // 
-            this.txtSubtotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtSubtotal.Location = new System.Drawing.Point(230, 15);
-            this.txtSubtotal.Name = "txtSubtotal";
-            this.txtSubtotal.Size = new System.Drawing.Size(100, 30);
-            this.txtSubtotal.TabIndex = 4;
+            this.invoiceSubtotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.invoiceSubtotal.Location = new System.Drawing.Point(230, 15);
+            this.invoiceSubtotal.Name = "txtSubtotal";
+            this.invoiceSubtotal.Size = new System.Drawing.Size(100, 30);
+            this.invoiceSubtotal.TabIndex = 4;
             // 
             // txtDiscountPct
             // 
@@ -158,7 +158,7 @@
             this.Controls.Add(this.txtTotal);
             this.Controls.Add(this.txtDiscountAmt);
             this.Controls.Add(this.txtDiscountPct);
-            this.Controls.Add(this.txtSubtotal);
+            this.Controls.Add(this.invoiceSubtotal);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
@@ -177,7 +177,7 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.TextBox txtSubtotal;
+        private System.Windows.Forms.TextBox invoiceSubtotal;
         private System.Windows.Forms.TextBox txtDiscountPct;
         private System.Windows.Forms.TextBox txtDiscountAmt;
         private System.Windows.Forms.TextBox txtTotal;

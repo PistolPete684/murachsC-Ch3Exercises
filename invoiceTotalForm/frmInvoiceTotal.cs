@@ -24,7 +24,7 @@ namespace invoiceTotalForm
 
         private void btnCalculate_Click(object sender, EventArgs e)
         {
-            decimal subtotal = Convert.ToDecimal(txtSubtotal.Text);
+            decimal subtotal = Convert.ToDecimal(invoiceSubtotal.Text);
             decimal discountPct = 0m;
             if (subtotal >= 500)
             {
@@ -46,7 +46,7 @@ namespace invoiceTotalForm
             txtDiscountAmt.Text = discountAmt.ToString("c");
             txtTotal.Text = invoiceTotal.ToString("c");
 
-            txtSubtotal.Focus();
+            invoiceSubtotal.Focus();
         }
 
         private void btnExit_Click(object sender, EventArgs e)
