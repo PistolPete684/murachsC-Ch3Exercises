@@ -33,8 +33,8 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.txtSubtotal = new System.Windows.Forms.TextBox();
-            this.txtDiscountPercentage = new System.Windows.Forms.TextBox();
-            this.txtDiscountAmount = new System.Windows.Forms.TextBox();
+            this.txtDiscountPct = new System.Windows.Forms.TextBox();
+            this.txtDiscountAmt = new System.Windows.Forms.TextBox();
             this.txtTotal = new System.Windows.Forms.TextBox();
             this.btnCalculate = new System.Windows.Forms.Button();
             this.btnExit = new System.Windows.Forms.Button();
@@ -93,25 +93,25 @@
             this.txtSubtotal.Size = new System.Drawing.Size(100, 30);
             this.txtSubtotal.TabIndex = 4;
             // 
-            // txtDiscountPercentage
+            // txtDiscountPct
             // 
-            this.txtDiscountPercentage.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.txtDiscountPercentage.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDiscountPercentage.Location = new System.Drawing.Point(230, 63);
-            this.txtDiscountPercentage.Name = "txtDiscountPercentage";
-            this.txtDiscountPercentage.ReadOnly = true;
-            this.txtDiscountPercentage.Size = new System.Drawing.Size(100, 30);
-            this.txtDiscountPercentage.TabIndex = 5;
+            this.txtDiscountPct.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.txtDiscountPct.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDiscountPct.Location = new System.Drawing.Point(230, 63);
+            this.txtDiscountPct.Name = "txtDiscountPct";
+            this.txtDiscountPct.ReadOnly = true;
+            this.txtDiscountPct.Size = new System.Drawing.Size(100, 30);
+            this.txtDiscountPct.TabIndex = 5;
             // 
-            // txtDiscountAmount
+            // txtDiscountAmt
             // 
-            this.txtDiscountAmount.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.txtDiscountAmount.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtDiscountAmount.Location = new System.Drawing.Point(230, 109);
-            this.txtDiscountAmount.Name = "txtDiscountAmount";
-            this.txtDiscountAmount.ReadOnly = true;
-            this.txtDiscountAmount.Size = new System.Drawing.Size(100, 30);
-            this.txtDiscountAmount.TabIndex = 6;
+            this.txtDiscountAmt.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.txtDiscountAmt.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtDiscountAmt.Location = new System.Drawing.Point(230, 109);
+            this.txtDiscountAmt.Name = "txtDiscountAmt";
+            this.txtDiscountAmt.ReadOnly = true;
+            this.txtDiscountAmt.Size = new System.Drawing.Size(100, 30);
+            this.txtDiscountAmt.TabIndex = 6;
             // 
             // txtTotal
             // 
@@ -156,8 +156,8 @@
             this.Controls.Add(this.btnExit);
             this.Controls.Add(this.btnCalculate);
             this.Controls.Add(this.txtTotal);
-            this.Controls.Add(this.txtDiscountAmount);
-            this.Controls.Add(this.txtDiscountPercentage);
+            this.Controls.Add(this.txtDiscountAmt);
+            this.Controls.Add(this.txtDiscountPct);
             this.Controls.Add(this.txtSubtotal);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
@@ -178,8 +178,8 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.TextBox txtSubtotal;
-        private System.Windows.Forms.TextBox txtDiscountPercentage;
-        private System.Windows.Forms.TextBox txtDiscountAmount;
+        private System.Windows.Forms.TextBox txtDiscountPct;
+        private System.Windows.Forms.TextBox txtDiscountAmt;
         private System.Windows.Forms.TextBox txtTotal;
         private System.Windows.Forms.Button btnCalculate;
         private System.Windows.Forms.Button btnExit;
