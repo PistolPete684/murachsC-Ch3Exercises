@@ -85,11 +85,11 @@
             this.label4.Text = "Total:";
             this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
-            // txtSubtotal
+            // invoiceSubtotal
             // 
             this.invoiceSubtotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.invoiceSubtotal.Location = new System.Drawing.Point(230, 15);
-            this.invoiceSubtotal.Name = "txtSubtotal";
+            this.invoiceSubtotal.Name = "invoiceSubtotal";
             this.invoiceSubtotal.Size = new System.Drawing.Size(100, 30);
             this.invoiceSubtotal.TabIndex = 4;
             // 
